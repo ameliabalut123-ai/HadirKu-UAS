@@ -1,4 +1,5 @@
 # HadirKu — Cek Kehadiran Kuliah
+Aplikasi (tanpa login): http://hadirku.ct.ws
 
 **HadirKu** (*Pantau kehadiran, aman sampai UAS*) adalah aplikasi web PHP sederhana untuk mengecek apakah kehadiran kuliah masih memenuhi syarat ikut UAS, menyimulasikan rencana absen, dan merekap banyak mata kuliah sekaligus.
 
@@ -122,8 +123,6 @@ Laporan UAS (PDF), hasil uji, gambar CFG, dan salinan sesi chat ada di folder `d
 │   ├── uji_cepat.php      # Uji CLI tanpa framework
 │   └── uji_jalur.php      # Uji jalur white-box simulasi_bolos()
 ├── docs/
-│   ├── laporan-uas-hadirku.pdf
-│   ├── laporan-uas-hadirku.docx
 │   ├── hasil-uji-uas.txt
 │   ├── cfg-simulasi-bolos.png
 │   └── sesi-freebuff-uas.md
